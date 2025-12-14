@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-content
+  namespace: web
+data:
+  index.html: |
+    <!DOCTYPE html>
+    <html>
+    <body>
+      <h1>Web Application Content</h1>
+      <p>This is my first application container in Kubernetes Cluster</p>
+    </body>
+    </html>
